@@ -1,0 +1,6 @@
+# Fichiers et dossiers à ignorer par Git
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.log
